@@ -1,8 +1,7 @@
 @echo off
-
+rem UNIX-like touch-style command
 if  "%~1" == "" (
 	echo %0: error. specify 1 more arguments.
-	pause
 	exit /b %errorlevel%
 )
 
@@ -13,5 +12,4 @@ for %%f in (%*) do (
 		copy /b %%f+,, %%f
 	)
 )
-pause
 exit /b %errorlevel%
